@@ -4,7 +4,7 @@ title: "故障排查相关内容"
 description: "带「故障排查」标签的已发布内容：节点超时、订阅更新失败、WiFi能用流量不能用、特定网站打不开等故障的阶梯式排查指南。"
 tag: "故障排查"
 date: "2026-08-02"
-updated: "Thu Sep 03 2026 00:00:00 GMT+0000 (Coordinated Universal Time)"
+updated: "Tue Dec 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)"
 author: 机场推荐评测实验室
 category: 标签索引
 tags: ["标签索引"]
@@ -16,7 +16,7 @@ status: published
 draft: false
 noindex: false
 cover: /og/default-og.webp
-answer: "「故障排查」标签聚合了全站 4 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。"
+answer: "「故障排查」标签聚合了全站 5 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。"
 updateCondition: "当带有该标签的已发布文章数量或范围发生变化时自动更新。"
 faq:
   - q: "节点突然全部显示超时，最快速的排查第一步是什么？"

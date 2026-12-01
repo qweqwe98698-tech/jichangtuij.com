@@ -253,7 +253,7 @@
   },
   {
     "id": "matrix-013",
-    "status": "pending",
+    "status": "published",
     "pillar": "troubleshooting",
     "slug": "virtual-network-adapter-tun-driver-deadlock-conflict-resolution",
     "targetKeyword": "TUN虚拟网卡驱动冲突解决",
@@ -269,8 +269,8 @@
       "新手入门"
     ],
     "coreProblem": "深入剖析 Windows 过滤平台（WFP）与 TUN 虚拟网卡驱动的底层交互机制，提供驱动死锁、路由黑洞与残留代理的系统级急救清单。",
-    "publishedAt": null,
-    "publishedUrl": null
+    "publishedAt": "2026-12-01",
+    "publishedUrl": "/troubleshooting/virtual-network-adapter-tun-driver-deadlock-conflict-resolution/"
   },
   {
     "id": "matrix-014",
