@@ -49,6 +49,13 @@
     "status": "published"
   },
   {
+    "url": "/ai/openai-anthropic-waf-browser-fingerprint-mitigation/",
+    "title": "OpenAI防风控防封号指南：Cloudflare与DataDome的WAF行为指纹模型解构及TLS/HTTP2/IP纯净度规避误伤技术规范",
+    "pillar": "/ai/",
+    "primaryKeyword": "OpenAI防风控防封号指南",
+    "status": "published"
+  },
+  {
     "url": "/articles/",
     "title": "全站文章归档库：深度评测、使用教程与行业分析知识全景",
     "pillar": "/articles/",

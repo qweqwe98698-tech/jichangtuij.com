@@ -274,7 +274,7 @@
   },
   {
     "id": "matrix-014",
-    "status": "pending",
+    "status": "published",
     "pillar": "ai",
     "slug": "openai-anthropic-waf-browser-fingerprint-mitigation",
     "targetKeyword": "OpenAI防风控防封号指南",
@@ -290,8 +290,8 @@
       "协议"
     ],
     "coreProblem": "解析主流 AI 平台背后 Cloudflare 与 DataDome 的 WAF 行为指纹模型（JA3/JA4 TLS 指纹、HTTP/2 参数、IP 纯净度），提供规避误伤的技术规范。",
-    "publishedAt": null,
-    "publishedUrl": null
+    "publishedAt": "2026-12-05",
+    "publishedUrl": "/ai/openai-anthropic-waf-browser-fingerprint-mitigation/"
   },
   {
     "id": "matrix-015",

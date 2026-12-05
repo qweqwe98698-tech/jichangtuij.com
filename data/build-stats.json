@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T19:00:11.982Z",
-  "totalPages": 125,
-  "indexablePages": 124,
+  "generatedAt": "2026-12-05T10:27:22.923Z",
+  "totalPages": 126,
+  "indexablePages": 125,
   "draftPages": 0,
-  "publishedArticles": 100,
+  "publishedArticles": 101,
   "outDir": "docs/.vitepress/dist"
 }
