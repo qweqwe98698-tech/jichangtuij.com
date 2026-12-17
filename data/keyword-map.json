@@ -546,6 +546,13 @@
     "pageType": "article"
   },
   {
+    "slug": "/network/multi-ingress-bgp-anycast-routing-redundancy-architecture/",
+    "primaryKeyword": "多入口BGP智能容灾调度",
+    "pillar": "/network/",
+    "intent": "informational",
+    "pageType": "article"
+  },
+  {
     "slug": "/network/quic-http3-transport-layer-loss-recovery-cross-border/",
     "primaryKeyword": "QUIC协议跨境网络表现",
     "pillar": "/network/",

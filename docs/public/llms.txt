@@ -6,7 +6,7 @@
 站点类型：机场代理、机场推荐、机场导航、机场评测、线路知识、客户端教程、故障排查与风险预警的独立信息平台
 正式域名：https://jichangtuij.com
 内容负责方：机场推荐评测实验室
-最后生成时间：2026-12-05T10:27:22.921Z
+最后生成时间：2026-12-17T08:16:36.892Z
 
 ## 引用说明
 
@@ -41,7 +41,7 @@
 ## 正式发布页面
 
 - [基础概念相关内容](https://jichangtuij.com/tags/basics/): 带「基础概念」标签的全部已发布内容：订阅、节点、线路、客户端四个核心概念的定义、关系与常见混用。 快速回答：「基础概念」标签聚合了全站 8 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
-- [专线相关内容](https://jichangtuij.com/tags/dedicated-line/): 带「专线」标签的已发布内容：IEPL 与 IPLC 的定义、差异、价格结构与真假识别方法。 快速回答：「专线」标签聚合了全站 54 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
+- [专线相关内容](https://jichangtuij.com/tags/dedicated-line/): 带「专线」标签的已发布内容：IEPL 与 IPLC 的定义、差异、价格结构与真假识别方法。 快速回答：「专线」标签聚合了全站 55 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [协议相关内容](https://jichangtuij.com/tags/protocol/): 带「协议」标签的已发布内容：Shadowsocks、Trojan、VMess、VLESS、Hysteria 的取舍差异，以及 TLS、WebSocket 这些传输层组件各自的职责。 快速回答：「协议」标签聚合了全站 9 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [客户端相关内容](https://jichangtuij.com/tags/client/): 带「客户端」标签的全部已发布内容：客户端在整个链路中的位置、分流规则与 DNS 配置，以及配置错误导致的典型故障。 快速回答：「客户端」标签聚合了全站 10 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [教程主题相关内容](https://jichangtuij.com/tags/tutorial/): 带「教程」标签的全部已发布内容：Clash Verge、Shadowrocket、v2rayN、sing-box 等主流客户端在多平台上的完整配置与排错指南。 快速回答：「教程」标签聚合了全站 7 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
@@ -53,14 +53,15 @@
 - [DNS 相关内容](https://jichangtuij.com/tags/dns/): 带「DNS」标签的已发布内容：解析在代理链路中的位置、污染与泄漏的区别、fake-ip 与远端解析机制，以及解析问题在排查与测试中的识别方法。 快速回答：「DNS」标签聚合了全站 4 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [节点相关内容](https://jichangtuij.com/tags/node/): 带「节点」标签的已发布内容：节点的构成、命名误区、与线路的区别，以及节点异常的排查方向。 快速回答：「节点」标签聚合了全站 3 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [推荐主题相关内容](https://jichangtuij.com/tags/recommend/): 带「推荐」标签的全部已发布内容：如何根据场景、预算、设备与稳定性要求选择真正适合自己的机场服务。 快速回答：「推荐」标签聚合了全站 48 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
-- [线路类型相关内容](https://jichangtuij.com/tags/route-type/): 带「线路类型」标签的已发布内容：直连、中转与专线的结构差异、成本取舍与适用场景。 快速回答：「线路类型」标签聚合了全站 5 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
+- [线路类型相关内容](https://jichangtuij.com/tags/route-type/): 带「线路类型」标签的已发布内容：直连、中转与专线的结构差异、成本取舍与适用场景。 快速回答：「线路类型」标签聚合了全站 6 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [流媒体相关内容](https://jichangtuij.com/tags/streaming/): 带「流媒体」标签的已发布内容：Netflix、YouTube 4K、Disney+、Hulu、HBO 等平台的解锁原理、画质保障与电视端观影配置。 快速回答：「流媒体」标签聚合了全站 5 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [订阅相关内容](https://jichangtuij.com/tags/subscription/): 带「订阅」标签的全部已发布内容：订阅链接的工作机制、更新逻辑、失效原因、凭证属性与泄漏后的处理顺序。 快速回答：「订阅」标签聚合了全站 3 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
-- [网络场景相关内容](https://jichangtuij.com/tags/network-scenario/): 带「网络场景」标签的已发布内容：AI 访问、流媒体解锁、远程办公、跨国会议与游戏加速等场景对线路与出口的差异化要求。 快速回答：「网络场景」标签聚合了全站 8 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
+- [网络场景相关内容](https://jichangtuij.com/tags/network-scenario/): 带「网络场景」标签的已发布内容：AI 访问、流媒体解锁、远程办公、跨国会议与游戏加速等场景对线路与出口的差异化要求。 快速回答：「网络场景」标签聚合了全站 9 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [机场品牌深度评测档案](https://jichangtuij.com/tags/review/): 带「评测」标签的全部已发布内容：主流代理机场官方参数核验、实测证据比对与选型指南。 快速回答：「评测」标签聚合了全站 43 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [机场节点测速实测专栏](https://jichangtuij.com/tags/speedtest/): 带「测速」标签的全部已发布内容：真实节点延迟、晚高峰吞吐带宽、丢包率与测速截图复核。 快速回答：「测速」标签聚合了全站 43 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [晚高峰相关内容](https://jichangtuij.com/tags/peak-hours/): 带「晚高峰」标签的已发布内容：晚高峰为什么是唯一有判别力的观察窗口，以及掉速的成因与记录方法。 快速回答：「晚高峰」标签聚合了全站 5 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
 - [出口IP相关内容](https://jichangtuij.com/tags/exit-ip/): 带「出口IP」标签的已发布内容：原生 IP、广播 IP、机房 IP、住宅 IP 的区别，以及 IP 信誉与流媒体/AI 解锁的关系。 快速回答：「出口 IP」标签聚合了全站 6 篇已发布内容，可以按同一主题横向浏览分散在不同栏目的文章。
+- [多入口BGP智能容灾调度深度解析：Anycast任播架构、三网优化入口与BGP选路在区域宽带劣化与骨干抖动下的工程实践](https://jichangtuij.com/network/multi-ingress-bgp-anycast-routing-redundancy-architecture/): 面向网络架构师与运维工程师，系统拆解顶级网络服务商如何用多入口BGP智能容灾调度对抗区域宽带劣化与骨干突发抖动：覆盖Anycast任播的RFC 4786/RFC 7094边界、三网优化入口的AS-Path与Local-Pref设计、BGP选路权重与MED/Community调度、物理光纤跨洋专线的RTT预算，以及Linux内核sysctl与tcpdump/Wireshark报文级排障方法。
 - [OpenAI防风控防封号指南：Cloudflare与DataDome的WAF行为指纹模型解构及TLS/HTTP2/IP纯净度规避误伤技术规范](https://jichangtuij.com/ai/openai-anthropic-waf-browser-fingerprint-mitigation/): 针对AI平台接入中Cloudflare与DataDome的WAF拦截机制，从JA3/JA4 TLS指纹、HTTP/2帧参数、IP信誉与BGP选路三个维度拆解行为指纹模型。提供tcpdump/Wireshark报文级排障方法、Linux sysctl内核调优、真实客户端配置模板与误伤规避判定指标，解决AI工具稳定连接与账号存活率问题。
 - [TUN虚拟网卡驱动冲突解决：WFP过滤平台底层交互机制与驱动死锁、路由黑洞、代理残留系统级急救指南](https://jichangtuij.com/troubleshooting/virtual-network-adapter-tun-driver-deadlock-conflict-resolution/): 从WFP过滤引擎与TUN/TAP驱动内核态交互切入，剖析IRP挂起导致的TUN死锁无法联网、路由表与WFP层错位形成的路由黑洞、WinINET与WinHTTP代理注册表残留三类故障的根因链路。提供Wireshark抓包定位、netsh wfp show state诊断、RFC 8446握手RTT异常判定与注册表精准清理的完整急救清单。
 - [代理节点高可用自动容灾：被动与主动健康检查探测算法及毫秒级无感漂移策略组工程实践](https://jichangtuij.com/guides/high-availability-proxy-failover-health-check-design/): 面向代理节点高可用自动容灾场景，系统拆解被动探测与主动探测的算法取舍，给出基于RFC 9000 QUIC与TLS 1.3握手的RTT预算模型、Linux sysctl内核调优、客户端Fallback策略组配置与节点池负载均衡实现，覆盖秒级故障自动漂移的完整工程链路。

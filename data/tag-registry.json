@@ -7,7 +7,7 @@
       "name": "专线",
       "title": "专线相关内容",
       "primaryKeyword": "机场专线",
-      "count": 54,
+      "count": 55,
       "indexable": true,
       "path": "/tags/dedicated-line/"
     },
@@ -57,6 +57,15 @@
       "path": "/tags/protocol/"
     },
     {
+      "slug": "network-scenario",
+      "name": "网络场景",
+      "title": "网络场景相关内容",
+      "primaryKeyword": "网络使用场景与线路需求",
+      "count": 9,
+      "indexable": true,
+      "path": "/tags/network-scenario/"
+    },
+    {
       "slug": "basics",
       "name": "基础概念",
       "title": "基础概念相关内容",
@@ -64,15 +73,6 @@
       "count": 8,
       "indexable": true,
       "path": "/tags/basics/"
-    },
-    {
-      "slug": "network-scenario",
-      "name": "网络场景",
-      "title": "网络场景相关内容",
-      "primaryKeyword": "网络使用场景与线路需求",
-      "count": 8,
-      "indexable": true,
-      "path": "/tags/network-scenario/"
     },
     {
       "slug": "tutorial",
@@ -120,6 +120,15 @@
       "path": "/tags/beginner/"
     },
     {
+      "slug": "route-type",
+      "name": "线路类型",
+      "title": "线路类型相关内容",
+      "primaryKeyword": "机场线路类型",
+      "count": 6,
+      "indexable": true,
+      "path": "/tags/route-type/"
+    },
+    {
       "slug": "cost-structure",
       "name": "成本结构",
       "title": "成本结构相关内容",
@@ -154,15 +163,6 @@
       "count": 5,
       "indexable": true,
       "path": "/tags/streaming/"
-    },
-    {
-      "slug": "route-type",
-      "name": "线路类型",
-      "title": "线路类型相关内容",
-      "primaryKeyword": "机场线路类型",
-      "count": 5,
-      "indexable": true,
-      "path": "/tags/route-type/"
     },
     {
       "slug": "dns",

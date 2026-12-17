@@ -295,7 +295,7 @@
   },
   {
     "id": "matrix-015",
-    "status": "pending",
+    "status": "published",
     "pillar": "network",
     "slug": "multi-ingress-bgp-anycast-routing-redundancy-architecture",
     "targetKeyword": "多入口BGP智能容灾调度",
@@ -311,7 +311,7 @@
       "网络场景"
     ],
     "coreProblem": "全面揭秘顶级网络服务商如何利用 BGP 多线接入与 Anycast 智能路由技术，抵御区域性本地宽带劣化与骨干网突发抖动。",
-    "publishedAt": null,
-    "publishedUrl": null
+    "publishedAt": "2026-12-17",
+    "publishedUrl": "/network/multi-ingress-bgp-anycast-routing-redundancy-architecture/"
   }
 ]
